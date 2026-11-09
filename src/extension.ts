@@ -37,7 +37,8 @@
  * strings — see IMPLEMENTATION_TEMPLATES and RESEARCH_TEMPLATES below.
  */
 
-import { Type, StringEnum } from "@earendil-works/pi-ai";
+import { Type } from "typebox";
+import { StringEnum } from "@earendil-works/pi-ai";
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import os from "node:os";
 import fs from "node:fs";
